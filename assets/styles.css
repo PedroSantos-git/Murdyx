@@ -1,6 +1,6 @@
 /* ===== MURDOKU — Liquid Glass ===== */
 :root {
-  --bg: #08090d;
+  --bg: #000000; /* aspeto Sonyx (Fase 4a): preto OLED, vidro neutro, manchas violeta/magenta/ciano */
   --bg-2: #101219;
   --bg-3: #171a23;
   --text: #eef0f5;
@@ -16,9 +16,9 @@
   --radius: 22px;
   --radius-s: 14px;
 
-  --glass-bg: linear-gradient(158deg, rgba(255, 255, 255, .075), rgba(255, 255, 255, .025) 55%, rgba(255, 255, 255, .045));
+  --glass-bg: rgba(34, 34, 38, 0.46);
   --glass-blur: blur(26px) saturate(180%);
-  --glass-border: 1px solid rgba(255, 255, 255, .12);
+  --glass-border: 1px solid rgba(255, 255, 255, .20);
   --glass-shadow:
     0 28px 70px -18px rgba(0, 0, 0, .6),
     0 10px 28px -12px rgba(0, 0, 0, .45),
@@ -55,10 +55,10 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
   position: absolute; border-radius: 50%; mix-blend-mode: screen;
   animation: drift 30s var(--ease) infinite alternate;
 }
-.bg-blobs span:nth-child(1) { width: 52vmax; height: 52vmax; left: -14vmax; top: -18vmax; background: #ff453a; }
-.bg-blobs span:nth-child(2) { width: 46vmax; height: 46vmax; right: -16vmax; top: 2vmax; background: #5b4bff; animation-delay: -8s; }
-.bg-blobs span:nth-child(3) { width: 40vmax; height: 40vmax; left: 14vmax; bottom: -22vmax; background: #9d3bff; animation-delay: -15s; }
-.bg-blobs span:nth-child(4) { width: 34vmax; height: 34vmax; right: 6vmax; bottom: -6vmax; background: #ff8a3d; animation-delay: -22s; }
+.bg-blobs span:nth-child(1) { width: 52vmax; height: 52vmax; left: -14vmax; top: -18vmax; background: #ec4899; }
+.bg-blobs span:nth-child(2) { width: 46vmax; height: 46vmax; right: -16vmax; top: 2vmax; background: #7c3aed; animation-delay: -8s; }
+.bg-blobs span:nth-child(3) { width: 40vmax; height: 40vmax; left: 14vmax; bottom: -22vmax; background: #7c3aed; animation-delay: -15s; }
+.bg-blobs span:nth-child(4) { width: 34vmax; height: 34vmax; right: 6vmax; bottom: -6vmax; background: #22d3ee; animation-delay: -22s; }
 @keyframes drift { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(7vmax, 5vmax, 0) scale(1.18); } }
 @media (prefers-reduced-motion: reduce) { .bg-blobs span { animation: none; } }
 
