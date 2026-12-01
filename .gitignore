@@ -6,3 +6,4 @@ dist/
 package.json
 package-lock.json
 tools/pages/
+CLAUDE.local.md
