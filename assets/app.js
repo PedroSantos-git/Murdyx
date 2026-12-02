@@ -260,7 +260,7 @@ function renderCase(c, isTutorial) {
   clues.append(el(`
     <div class="suspect">
       <div class="tok victim">${esc(initials(c.victim))}</div>
-      <div class="body"><div class="nm">${esc(c.victim)} <span style="color:var(--accent-2);font-size:11px">· VÍTIMA</span></div>
+      <div class="body"><div class="nm">${esc(c.victim)} <span style="color:var(--danger-2);font-size:11px">· VÍTIMA</span></div>
       <div class="cl victim">Estava na última célula restante — sozinha com o assassino.</div></div>
     </div>
   `));
@@ -453,7 +453,7 @@ function buildAuthBoard(c, board) {
 
   const picker = el(`<div class="suspect-picker"></div>`);
   suspects.forEach((s) => picker.append(el(`<button data-i="${s.i}"><span class="sw" style="background:${s.color}"></span>${esc(s.n)}</button>`)));
-  picker.append(el(`<button data-i="V" class="pick-victim"><span class="sw" style="background:var(--accent)"></span>${esc(c.victim)} · vítima</button>`));
+  picker.append(el(`<button data-i="V" class="pick-victim"><span class="sw" style="background:var(--danger)"></span>${esc(c.victim)} · vítima</button>`));
 
   const tools = el(`
     <div class="grid-tools">
