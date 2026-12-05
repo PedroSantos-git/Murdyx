@@ -1,10 +1,10 @@
-# CLAUDE.md — Murdoku (pasta e repo `SudoMurder`)
+# CLAUDE.md — Murdyx (pasta e repo `Murdyx`; antes Murdoku/`SudoMurder`)
 
 Repositório **público**: nada de dados pessoais, chaves, servidores ou caminhos com nome de utilizador. Notas privadas só em `CLAUDE.local.md` (ignorado).
 
 ## Objetivo
 Companion web **não oficial** do livro «Murdoku — 80 Crimes para Resolver»: grelha de dedução interativa para os casos, regras e resoluções.
-https://sudo-murder.4online.pt · só Web, sem login, sem base de dados. Descrição e formato dos dados: `README.md`.
+https://murdyx.4online.pt · só Web, sem login, sem base de dados. Descrição e formato dos dados: `README.md`.
 
 ## Stack e ficheiros
 Site estático (HTML, CSS, JavaScript em módulos ES), sem build. Fonte Inter pelo Google Fonts.
@@ -27,7 +27,7 @@ Não há lint nem build. `npm test` não serve (é o texto por omissão).
 `package.json` e `package-lock.json` estão no `.gitignore`: servem só as ferramentas locais (num clone novo: `npm i jsdom mupdf @napi-rs/canvas`).
 Correr as ferramentas na raiz do repo. `rpdf.mjs … page` grava em `tools/pages/x.png` (ignorado; a pasta tem de existir).
 
-Deploy: push para `main` → Vercel serve a pasta tal como está; confirmar em https://sudo-murder.4online.pt.
+Deploy: push para `main` → Vercel serve a pasta tal como está; confirmar em https://murdyx.4online.pt.
 
 ## Regras e armadilhas
 - O conteúdo dos puzzles pertence aos autores e à editora. Acrescentar mais material do livro ou de terceiros é decisão do Pedro.

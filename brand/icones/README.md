@@ -1,7 +1,7 @@
-# Ícones de Murdoku
+# Ícones do Murdyx
 
 Gerados de `~/Code/4online/brand/icones-apps` (`aplicar.py kit`), ícone «murdoku» aprovado pelo Pedro a 01/12/2026.
-Todos os tipos ficam aqui, mesmo os que este projeto ainda não usa. Para refazer: `python3 aplicar.py kit SudoMurder`.
+Todos os tipos ficam aqui, mesmo os que este projeto ainda não usa. Para refazer: `python3 aplicar.py kit Murdyx`.
 
 - `web/` — favicon.ico (16+32+48), favicon-16/32/48.png, favicon.svg, apple-touch-icon.png (180), icon-192/512.png,
   icon-maskable-512.png (PWA), icon-1024.png

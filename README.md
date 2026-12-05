@@ -1,4 +1,4 @@
-# Murdoku — 80 Crimes para Resolver · site interativo
+# Murdyx — companion do livro «Murdoku — 80 Crimes para Resolver»
 
 Companion web **não-oficial** do livro *Murdoku — 80 Crimes para Resolver*
 (Manuel Garand · Zero a Oito). Resolve cada caso de forma interativa: coloca

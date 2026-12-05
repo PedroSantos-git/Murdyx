@@ -66,7 +66,7 @@ document.body.prepend(el(`<div class="bg-blobs" aria-hidden="true"><span></span>
 document.body.prepend(el(`
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="#/"><span class="dot"></span>MUR<b>DOKU</b></a>
+      <a class="brand" href="#/"><span class="dot"></span>MUR<b>DYX</b></a>
       <nav>
         <a data-path="" href="#/">Início</a>
         <a data-path="casos" href="#/casos">80 Casos</a>
@@ -78,7 +78,7 @@ document.body.prepend(el(`
 `));
 document.body.append(el(`
   <footer>
-    Companion interativo não-oficial do livro <i>Murdoku — 80 Crimes para Resolver</i> (Manuel Garand · Zero a Oito).
+    Murdyx — companion interativo não-oficial do livro <i>Murdoku — 80 Crimes para Resolver</i> (Manuel Garand · Zero a Oito).
     Feito para resolveres os casos com a lógica na ponta dos dedos.
   </footer>
 `));
@@ -92,7 +92,7 @@ function renderHome() {
     <div class="wrap">
       <section class="hero">
         <div class="pill">80 crimes · uma grelha · um assassino</div>
-        <h1>MUR<span class="drip">DOKU</span></h1>
+        <h1>MUR<span class="drip">DYX</span></h1>
         <p class="tag">Localiza cada suspeito com lógica de Sudoku, encontra a última célula livre — e descobre quem ficou sozinho com a vítima.</p>
         <div class="cta">
           <a class="btn primary" href="#/casos">Ver os 80 casos →</a>
