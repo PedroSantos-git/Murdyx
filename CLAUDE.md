@@ -27,7 +27,7 @@ Não há lint nem build. `npm test` não serve (é o texto por omissão).
 `package.json` e `package-lock.json` estão no `.gitignore`: servem só as ferramentas locais (num clone novo: `npm i jsdom mupdf @napi-rs/canvas`).
 Correr as ferramentas na raiz do repo. `rpdf.mjs … page` grava em `tools/pages/x.png` (ignorado; a pasta tem de existir).
 
-Deploy: push para `main` → Vercel serve a pasta tal como está; confirmar em https://murdyx.4online.pt.
+Deploy de produção na Vercel (só a pedido do Pedro ou pelo botão do Deployx; o push não publica, regra de 06/12/2026): serve a pasta tal como está; confirmar em https://murdyx.4online.pt.
 
 ## Regras e armadilhas
 - O conteúdo dos puzzles pertence aos autores e à editora. Acrescentar mais material do livro ou de terceiros é decisão do Pedro.
